@@ -12,6 +12,7 @@
 ### 🏗 Currently Working On
 * **Footballer+** (React Native Mobile App)
 * **Unnamed** (Unity 2d video game)
+* **R#** (programming language)
 
 ### 📖 Currently Learning
 [![Learning](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)
