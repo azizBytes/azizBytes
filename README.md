@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abdulaziz%20AL-Yahya&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=azizBytes&descAlignY=58&descSize=22&animation=fadeIn" alt="header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0B2A4F,100:FF7F50&height=220&section=header&text=Abdulaziz%20AL-Yahya&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=azizBytes&descAlignY=58&descSize=22&animation=fadeIn" alt="header" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=4FD1C5&center=true&vCenter=true&width=700&lines=Front-End+%C2%B7+Mobile+%C2%B7+Game+Dev;Building+with+React%2C+Flutter+%26+Unity;Don't+look+back+in+anger+%F0%9F%8E%B6" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF7F50&center=true&vCenter=true&width=700&lines=Front-End+%C2%B7+Mobile+%C2%B7+Game+Dev;Building+with+React%2C+Flutter+%26+Unity;Don't+look+back+in+anger+%F0%9F%8E%B6" alt="Typing animation" />
 </a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=azizBytes&label=Profile+views&color=2c5364&style=for-the-badge" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=azizBytes&label=Profile+views&color=001F3F&style=for-the-badge" alt="profile views" />
 </p>
 
 </div>
@@ -90,6 +90,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7F50,50:0B2A4F,100:001F3F&height=110&section=footer" alt="footer" width="100%" />
 
 </div>
